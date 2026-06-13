@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "impeccable-uxui": {
+      "version": "1.0.0",
+      "installedAt": 1781284705418,
+      "registry": "https://clawhub.ai"
+    },
+    "taste-skill": {
+      "version": "1.6.1",
+      "installedAt": 1781284717977,
+      "registry": "https://clawhub.ai"
+    }
+  }
+}
